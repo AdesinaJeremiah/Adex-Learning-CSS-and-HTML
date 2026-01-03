@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif, Arial;
+}
+
+:root {
+  --maincolour: #787878;
+  --containercolourone: #6a5acd;
+  --conrainercolourtwo: #3c3c3c;
+}
+
+.top {
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 0.6rem 1.5rem;
+  row-gap: 3rem;
+  box-shadow: 0 0 7px #3c3c3c;
+}
+
+.top span {
+  color: var(--maincolour);
+  cursor: pointer;
+}
+
+.topthree span {
+  margin-left: 1.3rem;
+}
+
+.sectionone {
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 0.7rem 3rem;
+}
+
+.sectionspan {
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  font-weight: lighter;
+}
+
+.buttonone {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.sectionone a {
+  text-decoration: none;
+  color: var(--maincolour);
+  margin-left: 2rem;
+}
+
+.sectiononesub {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  font-size: 15px;
+}
+
+.buttonfive {
+  height: auto;
+  width: fit-content;
+  margin-left: 1.3rem;
+  display: flex;
+  align-items: center;
+}
+
+.buttonfive button {
+  height: auto;
+  width: 100%;
+  outline: none;
+  border: none;
+  background-color: var(--containercolourone);
+  border-radius: 1000rem;
+  padding: 0.8rem 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.image {
+  background-image: url(ajay-deewan-jmzMDRiuQfM-unsplash.jpg);
+  height: 250px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 2.7rem;
+  row-gap: 0.6rem;
+}
+
+.image h1 {
+  font-size: 3.2rem;
+}
+
+.image span {
+  color: #555;
+}
+
+.image p {
+  text-align: center;
+  font-weight: lighter;
+  font-size: 15px;
+}
+
+.btnsix {
+  height: auto;
+  width: fit-content;
+  border: 1.5px solid white;
+  background-color: transparent;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 100rem;
+  cursor: pointer;
+}
+
+.btnsix:hover {
+  background-color: var(--conrainercolourtwo);
+}
+
+.btnsix button {
+  height: 100%;
+  width: 100%;
+}
+
+.end {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  height: auto;
+  width: 100%;
+}
+
+.endcontainerone {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 0.4rem;
+  padding: 2.5rem 0.9rem;
+}
+
+.endcontainerone p {
+  font-size: 14px;
+  font-weight: lighter;
+  color: #333;
+}
+
+.endcontainerone h2 {
+  font-weight: light;
+  color: black;
+  position: relative;
+}
+
+.endcontainerone h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40%; /* underline length */
+  height: 3px; /* thickness */
+  background-color: var(--containercolourone);
+}
+
+.endcontainertwo {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 0.4rem;
+  padding: 2.5rem 0.9rem;
+  background-color: var(--containercolourone);
+  color: white;
+}
+
+.endcontainertwo p {
+  font-size: 14px;
+  font-weight: lighter;
+}
+
+.endcontainertwo h2 {
+  font-weight: light;
+  position: relative;
+}
+
+.endcontainertwo h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40%; /* underline length */
+  height: 3px; /* thickness */
+  background-color: white;
+}
+
+.endcontainerthree {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 0.4rem;
+  padding: 2.5rem 0.9rem;
+  background-color: var(--conrainercolourtwo);
+  color: white;
+}
+
+.endcontainerthree p {
+  font-size: 14px;
+  font-weight: lighter;
+}
+
+.endcontainerthree h2 {
+  font-weight: light;
+  position: relative;
+}
+
+.endcontainerthree h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 40%; /* underline length */
+  height: 3px; /* thickness */
+  background-color: white;
+}
+
+.para {
+  padding-bottom: 1.5rem;
+  padding-top: 1.5rem;
+}
